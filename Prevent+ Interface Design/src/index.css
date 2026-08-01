@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --color-navy: #0B1F33;
+  --color-slate: #152A3F;
+  --color-action: #2563EB;
+  --color-teal: #0FA6A6;
+  --color-green: #16A36A;
+  --color-amber: #F2A93B;
+  --color-red: #D64550;
+  --color-bg: #F6F8FB;
+  --color-card: #FFFFFF;
+  --color-text: #132238;
+  --color-secondary: #607086;
+  --color-muted: #8B98A9;
+  --color-border: #E3E8EF;
+  --color-teal-soft: #E9F8F6;
+  --color-blue-soft: #EDF4FF;
+  --color-amber-soft: #FFF6E7;
+  --color-red-soft: #FDEEEF;
+  --color-green-soft: #EDFAF4;
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Manrope', system-ui, sans-serif;
+  --radius-card: 18px;
+  --radius-input: 12px;
+  --radius-btn: 12px;
+  --shadow-card: 0 6px 24px rgba(20, 35, 55, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #F6F8FB;
+  color: #132238;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E3E8EF;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8B98A9;
+}
+
+/* Custom scrollbar fade */
+.scrollbar-fade {
+  scrollbar-width: thin;
+  scrollbar-color: #E3E8EF transparent;
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid #0FA6A6;
+  outline-offset: 2px;
+}
+
+/* Chart tooltips */
+.recharts-tooltip-wrapper {
+  filter: drop-shadow(0 4px 12px rgba(20, 35, 55, 0.10));
+}
+
+/* Sidebar gradient */
+.sidebar-bg {
+  background: linear-gradient(180deg, #0B1F33 0%, #152A3F 100%);
+}
+
+/* Transition base */
+.transition-base {
+  transition: all 0.15s ease;
+}
